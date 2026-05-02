@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Countries UI</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <h1>Where in the world?</h1>
+        <button onclick="toggleTheme()">🌙 Dark Mode</button>
+      </div>
+    </header>
+    <div class="container">
+      <div class="controls">
+        <input type="text" placeholder="Search for a country..." />
+        <select>
+          <option>Filter by Region</option>
+          <option>Africa</option>
+          <option>America</option>
+          <option>Asia</option>
+          <option>Europe</option>
+          <option>Oceania</option>
+        </select>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <img src="https://flagcdn.com/w640/de.png" />
+          <div class="content">
+            <h3>Germany</h3>
+            <p>Population: 81,770,900</p>
+            <p>Region: Europe</p>
+            <p>Capital: Berlin</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/us.png" />
+          <div class="content">
+            <h3>United States</h3>
+            <p>Population: 323,947,000</p>
+            <p>Region: Americas</p>
+            <p>Capital: Washington, D.C.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/br.png" />
+          <div class="content">
+            <h3>Brazil</h3>
+            <p>Population: 206,135,893</p>
+            <p>Region: Americas</p>
+            <p>Capital: Brasília</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/is.png" />
+          <div class="content">
+            <h3>Iceland</h3>
+            <p>Population: 334,300</p>
+            <p>Region: Europe</p>
+            <p>Capital: Reykjavik</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/af.png" />
+          <div class="content">
+            <h3>Afghanistan</h3>
+            <p>Population: 27,657,145</p>
+            <p>Region: Asia</p>
+            <p>Capital: Kabul</p>
+    </div>
+    </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/ax.png" />
+          <div class="content">
+            <h3>Aland Island</h3>
+            <p>Population: 28,875</p>
+            <p>Region: Europe</p>
+            <p>Capital: Mariehamn</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/al.png" />
+          <div class="content">
+            <h3>Albania</h3>
+            <p>Population: 2,886,026</p>
+            <p>Region: Europe</p>
+            <p>Capital: Tirana</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://flagcdn.com/w640/dz.png" />
+          <div class="content">
+            <h3>Algeria</h3>
+            <p>Population: 40,400,000</p>
+            <p>Region: Africa</p>
+          <p>Capital: Algiers</p>
+        </div>
+      </div>
+    </div>
+    <script>
+      function toggleTheme() {
+        document.body.classList.toggle("light");
+      }
+    </script>
+  </body>
+</html>

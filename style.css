@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #202c37;
+  color: #fff;
+  transition: 0.3s;
+}
+header {
+  background: #2b3945;
+  padding: 20px 0;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+button {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+input,
+select {
+  background: #2b3945;
+  color: #fff;
+  border: none;
+  padding: 15px;
+  border-radius: 6px;
+}
+input {
+  width: 350px;
+  max-width: 100%;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+.card {
+  background: #2b3945;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+.content {
+  padding: 20px;
+}
+.content h3 {
+  margin-bottom: 15px;
+}
+.content p {
+  margin: 8px 0;
+}
+.light {
+  background: #fafafa;
+  color: #111;
+}
+.light header,
+.light .card,
+.light input,
+.light select {
+  background: #fff;
+  color: #111;
+}
+.light button {
+  color: #111;
+}
+@media (max-width: 768px) {
+  .nav,
+  .controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  input,
+  select {
+    width: 100%;
+  }
+}
